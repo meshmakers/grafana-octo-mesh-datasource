@@ -72,7 +72,7 @@
     "@grafana/data": "^12.3.0",
     "@grafana/i18n": "^12.3.0",
     "@grafana/runtime": "^12.3.0",
-    "@grafana/ui": "^12.3.0",
+    "@grafana/ui": "^100.0.0",
     "@grafana/schema": "^12.3.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0"
